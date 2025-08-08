@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/css.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <title>LOGIN Page</title>
+</head>
+<style>
+    .log .right {
+        border-top-left-radius: 30px;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 0px;
+        border-top-right-radius: 0px;
+    }
+
+    .log .left {
+        border-top-left-radius: 0px;
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="log">
+            <div class="right">
+                <h1>USER LOGIN</h1>
+                <div class="user" id="user">
+                    <i class="fa-solid fa-user"><input type="text" id="email" placeholder="Email"></i>
+
+                </div>
+                <span id="invaliduser"></span>
+
+                <div class="pass" id="password">
+                    <i class="fa-solid fa-lock"><input type="password" id="pass" placeholder="Password"></i>
+
+                </div>
+                <span id="invalidpass"></span>
+
+                <div class="foot">
+                    <p><input type="checkbox">Remember me</p>
+                    <p>Forget password?</p>
+                </div>
+                <div class="button">
+                    <button>LOGIN</button>
+                </div>
+            </div>
+            <div class="left">
+                <h1>Welcome to our website</h1>
+                <p>Here we offer the best services for everyone</p>
+                <img src="img/shape.png" alt="" width="300px">
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+
+</html>
